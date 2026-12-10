@@ -1,0 +1,6 @@
+{
+  "name": "Olovli Tandir",
+  "description": "Milliy unovoyxona uchun rasimli taomlar retseptlari, fotosuratlar galereyasi va 08:00 dan 19:00 gacha tandir jadvali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
